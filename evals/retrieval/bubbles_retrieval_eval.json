@@ -1,0 +1,29 @@
+{
+  "set": "bubbles-retrieval-cmi2025",
+  "provenance": "agent-generated",
+  "last-verified": "never",
+  "about": "21 CMI 2025 questions from evals/accuracy/questions.json with the record that answers each. 'verbatim' matches the library almost word for word (easy); 'paraphrase' is agent-written and unchecked. Score each Bubble on whether the expected id is hit 1 and in the top 5.",
+  "questions": [
+    {"qid": "CMI-001", "expected": "rfi2026-cmi2025-001", "paraphrase": "Where does your audience data come from and how do you build your own segments?"},
+    {"qid": "CMI-062", "expected": "rfi2026-cmi2025-062", "paraphrase": "How do you stay compliant with privacy laws like GDPR and California's privacy act?"},
+    {"qid": "CMI-007", "expected": "rfi2026-cmi2025-007", "paraphrase": "Which ID resolution partners do you work with for cross-device matching?"},
+    {"qid": "CMI-013", "expected": "rfi2026-cmi2025-013", "paraphrase": "How granular can location targeting get — down to household or postal code?"},
+    {"qid": "CMI-063", "expected": "rfi2026-cmi2025-063", "paraphrase": "Are you SOC 2 or ISO certified?"},
+    {"qid": "CMI-015", "expected": "rfi2026-cmi2025-015", "paraphrase": "Can we change the lookback window on a retargeting pixel audience?"},
+    {"qid": "CMI-042", "expected": "rfi2026-cmi2025-042", "paraphrase": "What new features are on your roadmap?"},
+    {"qid": "CMI-016", "expected": "rfi2026-cmi2025-016", "paraphrase": "What reports can we pull out of the platform?"},
+    {"qid": "CMI-017", "expected": "rfi2026-cmi2025-017", "paraphrase": "How often do you send log-level data files back to us?"},
+    {"qid": "CMI-064", "expected": "rfi2026-cmi2025-064", "paraphrase": "What is your process when a consumer asks to see or delete their personal data?"},
+    {"qid": "CMI-018", "expected": "rfi2026-cmi2025-018", "paraphrase": "Do you offer any health-specific measurement, like script lift studies?"},
+    {"qid": "CMI-024", "expected": "rfi2026-cmi2025-024", "paraphrase": "Which third-party measurement vendors can plug into your DSP?"},
+    {"qid": "CMI-065", "expected": "rfi2026-cmi2025-065", "paraphrase": "How long do you keep data before deleting it?"},
+    {"qid": "CMI-029", "expected": "rfi2026-cmi2025-029", "paraphrase": "Which media types can we buy through you — video, connected TV, display?"},
+    {"qid": "CMI-036", "expected": "rfi2026-cmi2025-036", "paraphrase": "How do you limit how many times one person sees an ad?"},
+    {"qid": "CMI-066", "expected": "rfi2026-cmi2025-066", "paraphrase": "How do you keep client data secure?"},
+    {"qid": "CMI-041", "expected": "rfi2026-cmi2025-041", "paraphrase": "What fraud and brand safety vendors are built into the platform?"},
+    {"qid": "CMI-057", "expected": "rfi2026-cmi2025-057", "paraphrase": "How do PG deals get forecasted and paced in your DSP?"},
+    {"qid": "CMI-049", "expected": "rfi2026-cmi2025-049", "paraphrase": "Do you automatically lower bids in first-price auctions?"},
+    {"qid": "CMI-051", "expected": "rfi2026-cmi2025-051", "paraphrase": "What are all the ways we can target users?"},
+    {"qid": "CMI-055", "expected": "rfi2026-cmi2025-055", "paraphrase": "What contextual targeting do you offer?"}
+  ]
+}
